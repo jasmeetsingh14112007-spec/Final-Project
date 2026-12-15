@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal web development learning portfolio with HTML, CSS and JavaScript notes and examples.">
+  <title>Code Academy | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  
+  <!-- Header: contains the website logo and the main navigation links. -->
+  <header>
+    <a class="logo" href="index.html" aria-label="Code Academy home">CODE ACADEMY</span></a>
+    <!-- Navigation: lets visitors move between the Home, HTML, CSS and JavaScript pages. -->
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html" aria-current="page">Home</a>
+      <a href="html.html">HTML</a>
+      <a href="css.html">CSS</a>
+      <a href="javascript.html">JavaScript</a>
+    </nav>
+  </header>
+
+  <!-- Main: holds the primary content displayed on this page. -->
+  <main>
+    <!-- Welcome section: introduces Code Academy and links to the learning notes. -->
+    <section class="home-heading">
+      <p class="eyebrow">WELCOME TO MY LEARNING PORTFOLIO</p>
+      <h1>Build your knowledge of the web.</h1>
+      <p>A personal collection of notes, examples and useful references for learning the three core technologies of front-end web development.</p>
+      <a class="primary-link" href="html.html">Explore my learning notes <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Learning collections: presents the three web-development subjects. -->
+    <section class="provide-section" aria-labelledby="provide-title">
+      <div class="section-intro">
+        <p class="eyebrow">WHAT YOU'LL FIND HERE</p>
+        <h2 id="provide-title">We Provide</h2>
+        <p>Three focused collections of code notes and practical examples.</p>
+      </div>
+      <div class="language-grid">
+        <article class="language-card">
+          <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+          <h3>HTML Codes</h3>
+          <p>Elements and page structure used to organize meaningful web content.</p>
+          <span class="card-caption">Structure the web</span>
+        </article>
+        <article class="language-card">
+          <div class="card-icon" aria-hidden="true">#</div>
+          <h3>CSS Codes</h3>
+          <p>Styling rules for colour, typography, spacing and responsive layouts.</p>
+          <span class="card-caption">Style the web</span>
+        </article>
+        <article class="language-card">
+          <div class="card-icon" aria-hidden="true">{ }</div>
+          <h3>JavaScript Codes</h3>
+          <p>Programming concepts that bring interaction and behaviour to webpages.</p>
+          <span class="card-caption">Bring the web to life</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- About section: provides additional information about this learning portfolio. -->
+    <section class="about">
+      <div>
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2>Learning by building</h2>
+      </div>
+      <p>Code Academy is my personal web development learning portfolio. It brings together reference notes and short code examples that I can revisit while practising HTML, CSS and JavaScript. Each topic page includes a search tool, copyable examples and links to trusted documentation.</p>
+    </section>
+
+    <section class="portfolio-note">
+      <h2>My web development toolkit</h2>
+      <p>HTML provides the content and structure, CSS controls presentation and layout, and JavaScript adds interactive behaviour. Together, these technologies form the foundation of the projects and skills presented in this learning portfolio.</p>
+    </section>
+  </main>
+
+  <!-- Footer: displays the site name and portfolio information. -->
+  <footer><strong>Code Academy</strong><span>Personal Web Development Portfolio · 2026</span></footer>
+
+</body>
+</html>

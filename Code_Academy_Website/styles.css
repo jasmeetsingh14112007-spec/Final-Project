@@ -1,0 +1,158 @@
+/* Code Academy — shared responsive styles */
+:root {
+  --teal: #087f75;
+  --teal-dark: #06665f;
+  --ink: #202729;
+  --muted: #596568;
+  --page: #f4f6f8;
+  --mint: #e1f2ef;
+  --line: #dce3e3;
+  --white: #ffffff;
+}
+
+/* Global reset and base page settings. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+/* Header layout: places the logo and navigation on one line. */
+header {
+  min-height: 88px;
+  background: var(--white);
+  padding: 16px max(6%, calc((100% - 1320px) / 2));
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Logo styling. */
+.logo {
+  color: var(--teal);
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.logo span { color: #79bcb3; }
+/* Navigation links and their interactive states. */
+nav { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
+nav a { color: #30393b; text-decoration: none; font-size: 17px; padding: 7px 0; }
+nav a:hover, nav a.active { color: var(--teal); font-weight: 700; }
+nav a:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #8bcac1; outline-offset: 3px; }
+button, input { font: inherit; }
+/* Main content width and spacing. */
+main { width: min(88%, 1320px); margin: 42px auto 64px; }
+
+/* Introductory banner styles shared by the home and topic pages. */
+.home-heading, .page-heading {
+  text-align: center;
+  padding: clamp(42px, 6vw, 76px) 22px;
+  background: var(--mint);
+  border-radius: 12px;
+}
+.home-heading h1, .page-heading h1 { margin: 10px 0 14px; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.15; }
+.home-heading > p:not(.eyebrow), .page-heading > p:not(.eyebrow) { max-width: 760px; margin: 12px auto; font-size: 18px; }
+
+/* Small uppercase introductory labels. */
+.eyebrow {
+  color: var(--teal);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+/* Main call-to-action link on the home page. */
+.primary-link { display: inline-flex; gap: 12px; align-items: center; margin-top: 18px; padding: 12px 20px; border-radius: 7px; background: var(--teal); color: white; text-decoration: none; font-weight: 700; }
+.primary-link:hover { background: var(--teal-dark); }
+
+/* Home-page subject collection layout. */
+.provide-section { margin-top: 62px; }
+.section-intro { text-align: center; margin-bottom: 28px; }
+.section-intro h2 { font-size: 34px; margin: 4px 0; }
+.section-intro > p:last-child { color: var(--muted); margin: 5px 0; }
+.language-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+
+/* Shared surface styles for cards and content panels. */
+.language-card, .topic-card, .about, .portfolio-note, /* Further-reading links at the bottom of each cheat sheet. */
+.references {
+  background: var(--white); border: 1px solid var(--line); border-radius: 10px;
+}
+.language-card { padding: 28px; min-height: 240px; }
+.card-icon { width: 52px; height: 52px; display: grid; place-items: center; background: var(--mint); color: var(--teal); border-radius: 12px; font-weight: 800; font-size: 21px; }
+.language-card h3 { color: var(--teal); font-size: 24px; margin: 18px 0 8px; }
+.language-card p { color: var(--muted); margin: 0 0 18px; }
+.card-caption { color: var(--teal-dark); font-size: 14px; font-weight: 700; }
+.about { margin-top: 34px; padding: 28px; display: grid; grid-template-columns: minmax(190px, .7fr) 1.3fr; gap: 30px; align-items: center; }
+.about h2, .portfolio-note h2 { margin: 0; font-size: 25px; }
+.about p:last-child, .portfolio-note p { color: var(--muted); margin: 0; }
+.portfolio-note { margin-top: 20px; padding: 28px; }
+.portfolio-note p { margin-top: 8px; }
+.center { text-align: center; margin-top: 35px; }
+
+/* Search field and result-count layout. */
+.search-area { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin: 25px 0; }
+.topic-search { width: min(60%, 520px); padding: 12px 14px; border: 1px solid #cbd5d5; border-radius: 7px; background: white; }
+.result-count { color: var(--muted); font-size: 14px; }
+
+/* Grid layout for the HTML, CSS and JavaScript topic cards. */
+.topic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
+.topic-card { padding: 20px; min-width: 0; }
+.topic-card h2 { font-size: 20px; margin: 10px 0 5px; }
+.topic-card p { color: var(--muted); margin: 5px 0 14px; }
+.topic-number { color: var(--teal); font-weight: 800; }
+.topic-type { float: right; color: #758183; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+
+/* Code example panel and its copy button. */
+.code-sample { position: relative; background: #f0f3f4; padding: 13px; border-radius: 7px; overflow-x: auto; }
+.code-sample pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 38px; }
+.code-sample code { font-family: Consolas, Monaco, monospace; font-size: 13px; color: #273638; }
+.copy-button { position: absolute; right: 8px; bottom: 8px; border: 1px solid #b8ceca; background: white; color: var(--teal-dark); padding: 5px 11px; border-radius: 5px; cursor: pointer; font-size: 13px; }
+.copy-button:hover { background: var(--mint); }
+.no-results { text-align: center; padding: 20px; color: var(--muted); }
+.references { margin-top: 34px; padding: 25px 28px; }
+.references h2 { margin: 0 0 8px; font-size: 22px; }
+.references p { color: var(--muted); margin: 0 0 12px; }
+.references ul { margin: 0; padding-left: 22px; }
+.references li { margin: 7px 0; }
+.references a { color: var(--teal-dark); overflow-wrap: anywhere; }
+
+/* Footer layout and typography. */
+footer { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 24px 6%; background: white; border-top: 1px solid var(--line); color: var(--muted); }
+footer strong { color: var(--teal); }
+/* Tablet layout: reduce the number of topic columns. */
+@media (max-width: 900px) {
+  .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .language-grid { gap: 14px; }
+  .language-card { padding: 22px; }
+}
+
+/* Mobile layout: stack navigation, cards and footer content. */
+@media (max-width: 650px) {
+  header { justify-content: center; flex-direction: column; gap: 10px; padding: 15px 4%; }
+  nav { justify-content: center; gap: 18px; }
+  nav a { font-size: 15px; }
+  main { width: 92%; margin-top: 24px; }
+  .language-grid, .topic-grid { grid-template-columns: 1fr; }
+  .language-card { min-height: auto; }
+  .about { grid-template-columns: 1fr; gap: 10px; }
+  .search-area { align-items: stretch; flex-direction: column; }
+  .topic-search { width: 100%; }
+  footer { flex-direction: column; text-align: center; }
+  html {
+  scroll-behavior: smooth;
+}
+}
+
+

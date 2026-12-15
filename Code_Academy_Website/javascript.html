@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Cheat Sheet | Code Academy</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  
+  <!-- Header: contains the website logo and the main navigation links. -->
+  <header>
+    
+    <a class="logo" href="index.html" aria-label="Code Academy home">CODE ACADEMY<span>.</span></a>
+    
+    <!-- Navigation: lets visitors move between the Home, HTML, CSS and JavaScript pages. -->
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="html.html" >HTML</a>
+      <a href="css.html" >CSS</a>
+      <a href="javascript.html" class="active" aria-current="page">JavaScript</a>
+    </nav>
+  </header>
+
+  <!-- Main: holds the primary content displayed on this page. -->
+  <main>
+    
+    <!-- Page introduction: identifies which language cheat sheet is open. -->
+    <section class="page-heading">
+      <p>CODE ACADEMY LEARNING NOTES</p>
+      <h1>JavaScript Cheat Sheet { }</h1>
+      <p>Learn basic JavaScript code used to add actions to webpages.</p>
+    </section>
+
+    <!-- Search area: contains the topic search field and the visible topic count. -->
+    <section class="search-area">
+      <input class="topic-search" type="search" placeholder="Search topics..." aria-label="Search topics">
+      <span class="result-count">Showing 20 topics</span>
+    </section>
+
+    <!-- Topic grid: displays the learning topics as individual cards. -->
+    <section class="topic-grid">
+      <!-- Topic card: demonstrates Variables: let and const. -->
+      <article class="topic-card" data-search="variables: let and const use let for values that can change and const for values that should not be reassigned. let score = 10;
+const sitename = &quot;Code Academy&quot;;">
+          <div class="topic-card-top"><span class="topic-number">01</span><span class="topic-type">JS</span></div>
+          <h2>Variables: let and const</h2>
+          <p>Use let for values that can change and const for values that should not be reassigned.</p>
+          <div class="code-sample"><pre><code>let score = 10;
+const siteName = "Code Academy";</code></pre><button class="copy-button" type="button" aria-label="Copy Variables: let and const example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Strings. -->
+<article class="topic-card" data-search="strings a string stores text inside quotes or backticks. const greeting = &quot;hello, world!&quot;;">
+          <div class="topic-card-top"><span class="topic-number">02</span><span class="topic-type">JS</span></div>
+          <h2>Strings</h2>
+          <p>A string stores text inside quotes or backticks.</p>
+          <div class="code-sample"><pre><code>const greeting = "Hello, world!";</code></pre><button class="copy-button" type="button" aria-label="Copy Strings example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Numbers. -->
+<article class="topic-card" data-search="numbers numbers can represent whole numbers and decimal values. let price = 19.99;
+let quantity = 3;">
+          <div class="topic-card-top"><span class="topic-number">03</span><span class="topic-type">JS</span></div>
+          <h2>Numbers</h2>
+          <p>Numbers can represent whole numbers and decimal values.</p>
+          <div class="code-sample"><pre><code>let price = 19.99;
+let quantity = 3;</code></pre><button class="copy-button" type="button" aria-label="Copy Numbers example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Booleans. -->
+<article class="topic-card" data-search="booleans a boolean has one of two values: true or false. let isloggedin = false;">
+          <div class="topic-card-top"><span class="topic-number">04</span><span class="topic-type">JS</span></div>
+          <h2>Booleans</h2>
+          <p>A boolean has one of two values: true or false.</p>
+          <div class="code-sample"><pre><code>let isLoggedIn = false;</code></pre><button class="copy-button" type="button" aria-label="Copy Booleans example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Arrays. -->
+<article class="topic-card" data-search="arrays an array stores multiple values in one variable. const languages = [&quot;html&quot;, &quot;css&quot;, &quot;javascript&quot;];">
+          <div class="topic-card-top"><span class="topic-number">05</span><span class="topic-type">JS</span></div>
+          <h2>Arrays</h2>
+          <p>An array stores multiple values in one variable.</p>
+          <div class="code-sample"><pre><code>const languages = ["HTML", "CSS", "JavaScript"];</code></pre><button class="copy-button" type="button" aria-label="Copy Arrays example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Array index. -->
+<article class="topic-card" data-search="array index access an array item using its zero-based index. const firstlanguage = languages[0];">
+          <div class="topic-card-top"><span class="topic-number">06</span><span class="topic-type">JS</span></div>
+          <h2>Array index</h2>
+          <p>Access an array item using its zero-based index.</p>
+          <div class="code-sample"><pre><code>const firstLanguage = languages[0];</code></pre><button class="copy-button" type="button" aria-label="Copy Array index example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Objects. -->
+<article class="topic-card" data-search="objects an object stores related information as key-value pairs. const student = {
+  name: &quot;alex&quot;,
+  age: 20
+};">
+          <div class="topic-card-top"><span class="topic-number">07</span><span class="topic-type">JS</span></div>
+          <h2>Objects</h2>
+          <p>An object stores related information as key-value pairs.</p>
+          <div class="code-sample"><pre><code>const student = {
+  name: "Alex",
+  age: 20
+};</code></pre><button class="copy-button" type="button" aria-label="Copy Objects example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Arithmetic operators. -->
+<article class="topic-card" data-search="arithmetic operators use operators to perform calculations. let total = 10 + 5;
+let remainder = 10 % 3;">
+          <div class="topic-card-top"><span class="topic-number">08</span><span class="topic-type">JS</span></div>
+          <h2>Arithmetic operators</h2>
+          <p>Use operators to perform calculations.</p>
+          <div class="code-sample"><pre><code>let total = 10 + 5;
+let remainder = 10 % 3;</code></pre><button class="copy-button" type="button" aria-label="Copy Arithmetic operators example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Comparison operators. -->
+<article class="topic-card" data-search="comparison operators compare values; the result is a boolean. console.log(5 > 3);
+console.log(5 === 5);">
+          <div class="topic-card-top"><span class="topic-number">09</span><span class="topic-type">JS</span></div>
+          <h2>Comparison operators</h2>
+          <p>Compare values; the result is a boolean.</p>
+          <div class="code-sample"><pre><code>console.log(5 &gt; 3);
+console.log(5 === 5);</code></pre><button class="copy-button" type="button" aria-label="Copy Comparison operators example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates If statement. -->
+<article class="topic-card" data-search="if statement run a block of code when a condition is true. if (score >= 50) {
+  console.log(&quot;passed&quot;);
+}">
+          <div class="topic-card-top"><span class="topic-number">10</span><span class="topic-type">JS</span></div>
+          <h2>If statement</h2>
+          <p>Run a block of code when a condition is true.</p>
+          <div class="code-sample"><pre><code>if (score &gt;= 50) {
+  console.log("Passed");
+}</code></pre><button class="copy-button" type="button" aria-label="Copy If statement example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Function declaration. -->
+<article class="topic-card" data-search="function declaration create reusable code that runs when the function is called. function greet(name) {
+  return &quot;hello &quot; + name;
+}
+greet(&quot;alex&quot;);">
+          <div class="topic-card-top"><span class="topic-number">11</span><span class="topic-type">JS</span></div>
+          <h2>Function declaration</h2>
+          <p>Create reusable code that runs when the function is called.</p>
+          <div class="code-sample"><pre><code>function greet(name) {
+  return "Hello " + name;
+}
+greet("Alex");</code></pre><button class="copy-button" type="button" aria-label="Copy Function declaration example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Arrow function. -->
+<article class="topic-card" data-search="arrow function write a function using the arrow syntax. const add = (a, b) => {
+  return a + b;
+};">
+          <div class="topic-card-top"><span class="topic-number">12</span><span class="topic-type">JS</span></div>
+          <h2>Arrow function</h2>
+          <p>Write a function using the arrow syntax.</p>
+          <div class="code-sample"><pre><code>const add = (a, b) =&gt; {
+  return a + b;
+};</code></pre><button class="copy-button" type="button" aria-label="Copy Arrow function example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates DOM selection. -->
+<article class="topic-card" data-search="dom selection select the first element matching a css selector. const heading = document.queryselector(&quot;h1&quot;);">
+          <div class="topic-card-top"><span class="topic-number">13</span><span class="topic-type">JS</span></div>
+          <h2>DOM selection</h2>
+          <p>Select the first element matching a CSS selector.</p>
+          <div class="code-sample"><pre><code>const heading = document.querySelector("h1");</code></pre><button class="copy-button" type="button" aria-label="Copy DOM selection example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Change text content. -->
+<article class="topic-card" data-search="change text content update the text inside an element. heading.textcontent = &quot;welcome!&quot;;">
+          <div class="topic-card-top"><span class="topic-number">14</span><span class="topic-type">JS</span></div>
+          <h2>Change text content</h2>
+          <p>Update the text inside an element.</p>
+          <div class="code-sample"><pre><code>heading.textContent = "Welcome!";</code></pre><button class="copy-button" type="button" aria-label="Copy Change text content example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Change styles. -->
+<article class="topic-card" data-search="change styles use the style property to update an element's inline css. heading.style.color = &quot;teal&quot;;">
+          <div class="topic-card-top"><span class="topic-number">15</span><span class="topic-type">JS</span></div>
+          <h2>Change styles</h2>
+          <p>Use the style property to update an element's inline CSS.</p>
+          <div class="code-sample"><pre><code>heading.style.color = "teal";</code></pre><button class="copy-button" type="button" aria-label="Copy Change styles example">Copy</button></div>
+        </article>
+
+        <!-- Topic card: demonstrates Add an event listener. -->
+<article class="topic-card" data-search="add an event listener run a function when an event occurs. button.addeventlistener(&quot;click&quot;, () => {
+  alert(&quot;button clicked!&quot;);
+});">
+          <div class="topic-card-top"><span class="topic-number">16</span><span class="topic-type">JS</span></div>
+          <h2>Add an event listener</h2>
+          <p>Run a function when an event occurs.</p>
+          <div class="code-sample"><pre><code>button.addEventListener("click", () =&gt; {
+  alert("Button clicked!");
+});</code></pre><button class="copy-button" type="button" aria-label="Copy Add an event listener example">Copy</button></div>
+        </article>
+        
+<!-- Topic card: demonstrates Template literals. -->
+<article class="topic-card" data-search="template literals use backticks and ${} to insert values into strings. const name = &quot;alex&quot;;
+const message = `hello, ${name}!`;">
+          <div class="topic-card-top"><span class="topic-number">17</span><span class="topic-type">JS</span></div>
+          <h2>Template literals</h2>
+          <p>Use backticks and ${} to insert values into strings.</p>
+          <div class="code-sample"><pre><code>const name = "Alex";
+const message = `Hello, ${name}!`;</code></pre><button class="copy-button" type="button" aria-label="Copy Template literals example">Copy</button></div>
+        </article>
+
+        <!-- Topic card: demonstrates Try and catch. -->
+<article class="topic-card" data-search="try and catch handle an error without stopping the rest of the program unexpectedly. try {
+  json.parse(&quot;invalid&quot;);
+} catch (error) {
+  console.log(&quot;something went wrong&quot;);
+}">
+          <div class="topic-card-top"><span class="topic-number">18</span><span class="topic-type">JS</span></div>
+          <h2>Try and catch</h2>
+          <p>Handle an error without stopping the rest of the program unexpectedly.</p>
+          <div class="code-sample"><pre><code>try {
+  JSON.parse("invalid");
+} catch (error) {
+  console.log("Something went wrong");
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Try and catch example">Copy</button></div>
+        </article>
+
+        <!-- Topic card: demonstrates Array forEach. -->
+<article class="topic-card" data-search="array foreach run a function once for each array item. languages.foreach((language) => {
+  console.log(language);
+});">
+          <div class="topic-card-top"><span class="topic-number">19</span><span class="topic-type">JS</span></div>
+          <h2>Array forEach</h2>
+          <p>Run a function once for each array item.</p>
+          <div class="code-sample"><pre><code>languages.forEach((language) =&gt; {
+  console.log(language);
+});</code></pre><button class="copy-button" type="button" aria-label="Copy Array forEach example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates setTimeout. -->
+<article class="topic-card" data-search="settimeout run a function once after a delay in milliseconds. settimeout(() => {
+  console.log(&quot;one second later&quot;);
+}, 1000);">
+          <div class="topic-card-top"><span class="topic-number">20</span><span class="topic-type">JS</span></div>
+          <h2>setTimeout</h2>
+          <p>Run a function once after a delay in milliseconds.</p>
+          <div class="code-sample"><pre><code>setTimeout(() =&gt; {
+  console.log("One second later");
+}, 1000);</code></pre><button class="copy-button" type="button" aria-label="Copy setTimeout example">Copy</button></div>
+        </article>
+    </section>
+    
+    <!-- Empty-search message: appears when no topic matches the search text. -->
+    <p class="no-results" hidden>No topics found. Try another search.</p>
+
+    <!-- References: lists external resources for further learning. -->
+    <section class="references" aria-labelledby="references-title">
+      <h2 id="references-title">References &amp; Further Reading</h2>
+      <p>The notes and examples on this page are learning summaries. Consult these official MDN Web Docs pages for complete explanations and up-to-date technical details.</p>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank" rel="noopener noreferrer">MDN JavaScript Guide</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference" target="_blank" rel="noopener noreferrer">MDN JavaScript reference</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener noreferrer">MDN DOM scripting guide</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer: displays the site name and portfolio information. -->
+  <footer><strong>Code Academy</strong><span>Personal Web Development Portfolio · 2026</span></footer>
+
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Cheat Sheet | Code Academy</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header: contains the website logo and the main navigation links. -->
+  <header>
+    
+    <a class="logo" href="index.html" aria-label="Code Academy home">CODE ACADEMY<span>.</span></a>
+    <!-- Navigation: lets visitors move between the Home, HTML, CSS and JavaScript pages. -->
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="html.html" class="active" aria-current="page">HTML</a>
+      <a href="css.html" >CSS</a>
+      <a href="javascript.html" >JavaScript</a>
+    </nav>
+  </header>
+
+  <!-- Main: holds the primary content displayed on this page. -->
+  <main>
+    <!-- Page introduction: identifies which language cheat sheet is open. -->
+    <section class="page-heading">
+      <p>CODE ACADEMY LEARNING NOTES</p>
+      <h1>HTML Cheat Sheet &lt;/&gt;</h1>
+      <p>Learn the basic elements used to add content and structure to webpages.</p>
+    </section>
+
+    <!-- Search area: contains the topic search field and the visible topic count. -->
+    <section class="search-area">
+     
+      <input class="topic-search" type="search" placeholder="Search topics..." aria-label="Search topics">
+      <span class="result-count">Showing 20 topics</span>
+    </section>
+
+    <!-- Topic grid: displays the learning topics as individual cards. -->
+    <section class="topic-grid">
+      <!-- Topic card: demonstrates Document structure. -->
+      <article class="topic-card" data-search="document structure the basic structure of an html page. <!doctype html>
+<html lang=&quot;en&quot;>
+<head>
+  <title>my page</title>
+</head>
+<body>
+</body>
+</html>">
+          <div class="topic-card-top"><span class="topic-number">01</span><span class="topic-type">HTML</span></div>
+          <h2>Document structure</h2>
+          <p>The basic structure of an HTML page.</p>
+          <div class="code-sample"><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;title&gt;My Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Document structure example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates section heading. -->
+<article class="topic-card" data-search="headings use h1 to h6 for page headings, in a logical order. <h1>main heading</h1>
+<h2>section heading</h2>">
+          <div class="topic-card-top"><span class="topic-number">02</span><span class="topic-type">HTML</span></div>
+          <h2>Headings</h2>
+          <p>Use h1 to h6 for page headings, in a logical order.</p>
+          <div class="code-sample"><pre><code>&lt;h1&gt;Main heading&lt;/h1&gt;
+&lt;h2&gt;Section heading&lt;/h2&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Headings example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Paragraph. -->
+<article class="topic-card" data-search="paragraph the p element represents a paragraph of text. <p>this is a paragraph.</p>">
+          <div class="topic-card-top"><span class="topic-number">03</span><span class="topic-type">HTML</span></div>
+          <h2>Paragraph</h2>
+          <p>The p element represents a paragraph of text.</p>
+          <div class="code-sample"><pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Paragraph example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Line break. -->
+<article class="topic-card" data-search="line break the br element starts a new line inside text. first line<br>second line">
+          <div class="topic-card-top"><span class="topic-number">04</span><span class="topic-type">HTML</span></div>
+          <h2>Line break</h2>
+          <p>The br element starts a new line inside text.</p>
+          <div class="code-sample"><pre><code>First line&lt;br&gt;Second line</code></pre><button class="copy-button" type="button" aria-label="Copy Line break example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Links. -->
+<article class="topic-card" data-search="links the a element links to another page or location. <a href=&quot;https://example.com&quot;>visit example</a>">
+          <div class="topic-card-top"><span class="topic-number">05</span><span class="topic-type">HTML</span></div>
+          <h2>Links</h2>
+          <p>The a element links to another page or location.</p>
+          <div class="code-sample"><pre><code>&lt;a href="https://example.com"&gt;Visit example&lt;/a&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Links example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Images. -->
+<article class="topic-card" data-search="images use src for the image path and alt for a text alternative. <img src=&quot;photo.jpg&quot; alt=&quot;a mountain view&quot;>">
+          <div class="topic-card-top"><span class="topic-number">06</span><span class="topic-type">HTML</span></div>
+          <h2>Images</h2>
+          <p>Use src for the image path and alt for a text alternative.</p>
+          <div class="code-sample"><pre><code>&lt;img src="photo.jpg" alt="A mountain view"&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Images example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Unordered list. -->
+<article class="topic-card" data-search="unordered list use ul with li elements for a bulleted list. <ul>
+  <li>html</li>
+  <li>css</li>
+</ul>">
+          <div class="topic-card-top"><span class="topic-number">07</span><span class="topic-type">HTML</span></div>
+          <h2>Unordered list</h2>
+          <p>Use ul with li elements for a bulleted list.</p>
+          <div class="code-sample"><pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+&lt;/ul&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Unordered list example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Ordered list. -->
+<article class="topic-card" data-search="ordered list use ol when the order of the list items matters. <ol>
+  <li>plan</li>
+  <li>build</li>
+</ol>">
+          <div class="topic-card-top"><span class="topic-number">08</span><span class="topic-type">HTML</span></div>
+          <h2>Ordered list</h2>
+          <p>Use ol when the order of the list items matters.</p>
+          <div class="code-sample"><pre><code>&lt;ol&gt;
+  &lt;li&gt;Plan&lt;/li&gt;
+  &lt;li&gt;Build&lt;/li&gt;
+&lt;/ol&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Ordered list example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Div container. -->
+<article class="topic-card" data-search="div container a div is a generic block container for grouping content. <div class=&quot;card&quot;>content here</div>">
+          <div class="topic-card-top"><span class="topic-number">09</span><span class="topic-type">HTML</span></div>
+          <h2>Div container</h2>
+          <p>A div is a generic block container for grouping content.</p>
+          <div class="code-sample"><pre><code>&lt;div class="card"&gt;Content here&lt;/div&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Div container example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Span container. -->
+<article class="topic-card" data-search="span container a span is an inline container for part of a text. <p>learn <span>html</span> today.</p>">
+          <div class="topic-card-top"><span class="topic-number">10</span><span class="topic-type">HTML</span></div>
+          <h2>Span container</h2>
+          <p>A span is an inline container for part of a text.</p>
+          <div class="code-sample"><pre><code>&lt;p&gt;Learn &lt;span&gt;HTML&lt;/span&gt; today.&lt;/p&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Span container example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Navigation. -->
+<article class="topic-card" data-search="navigation nav element main navigation links home page">
+          <div class="topic-card-top"><span class="topic-number">11</span><span class="topic-type">HTML</span></div>
+          <h2>Navigation</h2>
+          <p>The nav element contains major navigation links.</p>
+          <div class="code-sample"><pre><code>&lt;nav&gt;
+  &lt;a href="index.html"&gt;Home&lt;/a&gt;
+&lt;/nav&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Navigation example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Main content. -->
+<article class="topic-card" data-search="main content the main element holds the dominant content of the page. <main>
+  <h1>page content</h1>
+</main>">
+          <div class="topic-card-top"><span class="topic-number">12</span><span class="topic-type">HTML</span></div>
+          <h2>Main content</h2>
+          <p>The main element holds the dominant content of the page.</p>
+          <div class="code-sample"><pre><code>&lt;main&gt;
+  &lt;h1&gt;Page content&lt;/h1&gt;
+&lt;/main&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Main content example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Section. -->
+<article class="topic-card" data-search="section groups related content usually with a heading about text">
+  <div class="topic-card-top">
+    <span class="topic-number">13</span>
+    <span class="topic-type">HTML</span>
+  </div>
+
+  <h2>Section</h2>
+  <p>A section groups related content, usually with a heading.</p>
+
+  <div class="code-sample">
+    <pre><code>&lt;section&gt;
+  &lt;h2&gt;About&lt;/h2&gt;
+  &lt;p&gt;About text.&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+    <button class="copy-button" type="button" aria-label="Copy Section example">Copy</button>
+  </div>
+</article>
+
+<!-- Topic card: demonstrates Footer. -->
+<article class="topic-card" data-search="footer the footer contains closing information for a page or section. <footer>copyright 2026</footer>">
+          <div class="topic-card-top"><span class="topic-number">14</span><span class="topic-type">HTML</span></div>
+          <h2>Footer</h2>
+          <p>The footer contains closing information for a page or section.</p>
+          <div class="code-sample"><pre><code>&lt;footer&gt;Copyright 2026&lt;/footer&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Footer example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Table. -->
+<article class="topic-card" data-search="table use table rows and cells to present tabular information. <table>
+  <tr><th>name</th><th>age</th></tr>
+  <tr><td>alex</td><td>20</td></tr>
+</table>">
+          <div class="topic-card-top"><span class="topic-number">15</span><span class="topic-type">HTML</span></div>
+          <h2>Table</h2>
+          <p>Use table rows and cells to present tabular information.</p>
+          <div class="code-sample"><pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Alex&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Table example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Form. -->
+<article class="topic-card" data-search="form a form groups controls for collecting user input. <form action=&quot;/submit&quot; method=&quot;post&quot;>
+  <label for=&quot;name&quot;>name</label>
+  <input id=&quot;name&quot; name=&quot;name&quot;>
+  <button>send</button>
+</form>">
+          <div class="topic-card-top"><span class="topic-number">16</span><span class="topic-type">HTML</span></div>
+          <h2>Form</h2>
+          <p>A form groups controls for collecting user input.</p>
+          <div class="code-sample"><pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name&lt;/label&gt;
+  &lt;input id="name" name="name"&gt;
+  &lt;button&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Form example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Input types. -->
+<article class="topic-card" data-search="input types the type attribute controls what kind of data an input accepts. <input type=&quot;email&quot; placeholder=&quot;email&quot;>
+<input type=&quot;password&quot;>">
+          <div class="topic-card-top"><span class="topic-number">17</span><span class="topic-type">HTML</span></div>
+          <h2>Input types</h2>
+          <p>The type attribute controls what kind of data an input accepts.</p>
+          <div class="code-sample"><pre><code>&lt;input type="email" placeholder="Email"&gt;
+&lt;input type="password"&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Input types example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Button. -->
+<article class="topic-card" data-search="button a button allows a user to perform an action. <button type=&quot;button&quot;>click me</button>">
+          <div class="topic-card-top"><span class="topic-number">18</span><span class="topic-type">HTML</span></div>
+          <h2>Button</h2>
+          <p>A button allows a user to perform an action.</p>
+          <div class="code-sample"><pre><code>&lt;button type="button"&gt;Click me&lt;/button&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Button example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Class attribute. -->
+<article class="topic-card" data-search="class attribute a class identifies one or more elements for css or javascript. <p class=&quot;highlight&quot;>highlighted text</p>">
+          <div class="topic-card-top"><span class="topic-number">19</span><span class="topic-type">HTML</span></div>
+          <h2>Class attribute</h2>
+          <p>A class identifies one or more elements for CSS or JavaScript.</p>
+          <div class="code-sample"><pre><code>&lt;p class="highlight"&gt;Highlighted text&lt;/p&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy Class attribute example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates ID attribute. -->
+<article class="topic-card" data-search="id attribute an id identifies one unique element in a document. <section id=&quot;contact&quot;>contact details</section>">
+          <div class="topic-card-top"><span class="topic-number">20</span><span class="topic-type">HTML</span></div>
+          <h2>ID attribute</h2>
+          <p>An id identifies one unique element in a document.</p>
+          <div class="code-sample"><pre><code>&lt;section id="contact"&gt;Contact details&lt;/section&gt;</code></pre><button class="copy-button" type="button" aria-label="Copy ID attribute example">Copy</button></div>
+        </article>
+    </section>
+    <!-- Empty-search message: appears when no topic matches the search text. -->
+    <p class="no-results" hidden>No topics found. Try another search.</p>
+
+    <!-- References: lists external resources for further learning. -->
+    <section class="references" aria-labelledby="references-title">
+      <h2 id="references-title">References &amp; Further Reading</h2>
+      <p>The notes and examples on this page are learning summaries. Consult these official MDN Web Docs pages for complete explanations and up-to-date technical details.</p>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements" target="_blank" rel="noopener noreferrer">MDN HTML elements reference</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes" target="_blank" rel="noopener noreferrer">MDN HTML attributes reference</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms" target="_blank" rel="noopener noreferrer">MDN HTML forms guide</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer: displays the site name and portfolio information. -->
+  <footer><strong>Code Academy</strong><span>Personal Web Development Portfolio · 2026</span></footer>
+
+</body>
+</html>

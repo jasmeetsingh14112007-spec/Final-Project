@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Cheat Sheet | Code Academy</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header: contains the website logo and the main navigation links. -->
+  <header>
+    
+    <a class="logo" href="index.html" aria-label="Code Academy home">CODE ACADEMY<span>.</span></a>
+    <!-- Navigation: lets visitors move between the Home, HTML, CSS and JavaScript pages. -->
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="html.html" >HTML</a>
+      <a href="css.html" class="active" aria-current="page">CSS</a>
+      <a href="javascript.html" >JavaScript</a>
+    </nav>
+  </header>
+
+  <!-- Main: holds the primary content displayed on this page. -->
+  <main>
+    <!-- Page introduction: identifies which language cheat sheet is open. -->
+    <section class="page-heading">
+      <p>CODE ACADEMY LEARNING NOTES</p>
+      <h1>CSS Cheat Sheet ✳</h1>
+      <p>Learn how to change the appearance and layout of webpages.</p>
+    </section>
+
+    <!-- Search area: contains the topic search field and the visible topic count. -->
+    <section class="search-area">
+      <input class="topic-search" type="search" placeholder="Search topics..." aria-label="Search topics">
+      <span class="result-count">Showing 20 topics</span>
+    </section>
+
+    <!-- Topic grid: displays the learning topics as individual cards. -->
+    <section class="topic-grid">
+      <!-- Topic card: demonstrates Colour. -->
+      <article class="topic-card" data-search="colour set the foreground colour of text. p {
+  color: #dce7f2;
+}">
+          <div class="topic-card-top"><span class="topic-number">01</span><span class="topic-type">CSS</span></div>
+          <h2>Colour</h2>
+          <p>Set the foreground colour of text.</p>
+          <div class="code-sample"><pre><code>p {
+  color: #dce7f2;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Colour example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Background colour. -->
+<article class="topic-card" data-search="background colour set the background colour of an element. body {
+  background-color: #101923;
+}">
+          <div class="topic-card-top"><span class="topic-number">02</span><span class="topic-type">CSS</span></div>
+          <h2>Background colour</h2>
+          <p>Set the background colour of an element.</p>
+          <div class="code-sample"><pre><code>body {
+  background-color: #101923;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Background colour example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Font family. -->
+<article class="topic-card" data-search="font family choose the typeface used for text. body {
+  font-family: arial, sans-serif;
+}">
+          <div class="topic-card-top"><span class="topic-number">03</span><span class="topic-type">CSS</span></div>
+          <h2>Font family</h2>
+          <p>Choose the typeface used for text.</p>
+          <div class="code-sample"><pre><code>body {
+  font-family: Arial, sans-serif;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Font family example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Font weight. -->
+<article class="topic-card" data-search="font weight control how bold or light text appears. .title {
+  font-weight: 700;
+}">
+          <div class="topic-card-top"><span class="topic-number">04</span><span class="topic-type">CSS</span></div>
+          <h2>Font weight</h2>
+          <p>Control how bold or light text appears.</p>
+          <div class="code-sample"><pre><code>.title {
+  font-weight: 700;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Font weight example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Text alignment. -->
+<article class="topic-card" data-search="text alignment align inline content within an element. h1 {
+  text-align: center;
+}">
+          <div class="topic-card-top"><span class="topic-number">05</span><span class="topic-type">CSS</span></div>
+          <h2>Text alignment</h2>
+          <p>Align inline content within an element.</p>
+          <div class="code-sample"><pre><code>h1 {
+  text-align: center;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Text alignment example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Margin. -->
+<article class="topic-card" data-search="margin create space outside an element's border. .card {
+  margin: 20px;
+}">
+          <div class="topic-card-top"><span class="topic-number">06</span><span class="topic-type">CSS</span></div>
+          <h2>Margin</h2>
+          <p>Create space outside an element's border.</p>
+          <div class="code-sample"><pre><code>.card {
+  margin: 20px;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Margin example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Padding. -->
+<article class="topic-card" data-search="padding create space between content and its border. .card {
+  padding: 24px;
+}">
+          <div class="topic-card-top"><span class="topic-number">07</span><span class="topic-type">CSS</span></div>
+          <h2>Padding</h2>
+          <p>Create space between content and its border.</p>
+          <div class="code-sample"><pre><code>.card {
+  padding: 24px;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Padding example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Border. -->
+<article class="topic-card" data-search="border add a border around an element. .card {
+  border: 1px solid #31505c;
+}">
+          <div class="topic-card-top"><span class="topic-number">08</span><span class="topic-type">CSS</span></div>
+          <h2>Border</h2>
+          <p>Add a border around an element.</p>
+          <div class="code-sample"><pre><code>.card {
+  border: 1px solid #31505c;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Border example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Border radius. -->
+<article class="topic-card" data-search="border radius round the corners of an element. .card {
+  border-radius: 16px;
+}">
+          <div class="topic-card-top"><span class="topic-number">09</span><span class="topic-type">CSS</span></div>
+          <h2>Border radius</h2>
+          <p>Round the corners of an element.</p>
+          <div class="code-sample"><pre><code>.card {
+  border-radius: 16px;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Border radius example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Width and max-width. -->
+<article class="topic-card" data-search="width and max-width set an element's width and limit its maximum size. .container {
+  width: 90%;
+  max-width: 1100px;
+}">
+          <div class="topic-card-top"><span class="topic-number">10</span><span class="topic-type">CSS</span></div>
+          <h2>Width and max-width</h2>
+          <p>Set an element's width and limit its maximum size.</p>
+          <div class="code-sample"><pre><code>.container {
+  width: 90%;
+  max-width: 1100px;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Width and max-width example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Display flex. -->
+<article class="topic-card" data-search="display flex arrange items along a flexible row or column. .row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}">
+          <div class="topic-card-top"><span class="topic-number">11</span><span class="topic-type">CSS</span></div>
+          <h2>Display flex</h2>
+          <p>Arrange items along a flexible row or column.</p>
+          <div class="code-sample"><pre><code>.row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Display flex example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Flex direction. -->
+<article class="topic-card" data-search="flex direction choose the main axis direction in a flex container. .stack {
+  display: flex;
+  flex-direction: column;
+}">
+          <div class="topic-card-top"><span class="topic-number">12</span><span class="topic-type">CSS</span></div>
+          <h2>Flex direction</h2>
+          <p>Choose the main axis direction in a flex container.</p>
+          <div class="code-sample"><pre><code>.stack {
+  display: flex;
+  flex-direction: column;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Flex direction example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Justify content. -->
+<article class="topic-card" data-search="justify content align flex or grid items along the main axis. .nav {
+  display: flex;
+  justify-content: space-between;
+}">
+          <div class="topic-card-top"><span class="topic-number">13</span><span class="topic-type">CSS</span></div>
+          <h2>Justify content</h2>
+          <p>Align flex or grid items along the main axis.</p>
+          <div class="code-sample"><pre><code>.nav {
+  display: flex;
+  justify-content: space-between;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Justify content example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Align items. -->
+<article class="topic-card" data-search="align items align flex items along the cross axis. .row {
+  display: flex;
+  align-items: center;
+}">
+          <div class="topic-card-top"><span class="topic-number">14</span><span class="topic-type">CSS</span></div>
+          <h2>Align items</h2>
+          <p>Align flex items along the cross axis.</p>
+          <div class="code-sample"><pre><code>.row {
+  display: flex;
+  align-items: center;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Align items example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates CSS Grid. -->
+<article class="topic-card" data-search="css grid create a two-dimensional layout with rows and columns. .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}">
+          <div class="topic-card-top"><span class="topic-number">15</span><span class="topic-type">CSS</span></div>
+          <h2>CSS Grid</h2>
+          <p>Create a two-dimensional layout with rows and columns.</p>
+          <div class="code-sample"><pre><code>.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy CSS Grid example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Position. -->
+<article class="topic-card" data-search="position control how an element is positioned in the document. .badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}">
+          <div class="topic-card-top"><span class="topic-number">16</span><span class="topic-type">CSS</span></div>
+          <h2>Position</h2>
+          <p>Control how an element is positioned in the document.</p>
+          <div class="code-sample"><pre><code>.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Position example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates Hover pseudo-class. -->
+<article class="topic-card" data-search="hover pseudo-class apply styles while a pointing device is over an element. a:hover {
+  color: #55e6d0;
+}">
+          <div class="topic-card-top"><span class="topic-number">17</span><span class="topic-type">CSS</span></div>
+          <h2>Hover pseudo-class</h2>
+          <p>Apply styles while a pointing device is over an element.</p>
+          <div class="code-sample"><pre><code>a:hover {
+  color: #55e6d0;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Hover pseudo-class example">Copy</button></div>
+        </article>
+
+<!-- Topic card: demonstrates CSS variables. -->
+<article class="topic-card" data-search="css variables store reusable values in custom properties. :root {
+  --accent: #55e6d0;
+}
+.button { color: var(--accent); }">
+          <div class="topic-card-top"><span class="topic-number">18</span><span class="topic-type">CSS</span></div>
+          <h2>CSS variables</h2>
+          <p>Store reusable values in custom properties.</p>
+          <div class="code-sample"><pre><code>:root {
+  --accent: #55e6d0;
+}
+.button { color: var(--accent); }</code></pre><button class="copy-button" type="button" aria-label="Copy CSS variables example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Box sizing. -->
+<article class="topic-card" data-search="box sizing include padding and border in an element's declared width. * {
+  box-sizing: border-box;
+}">
+          <div class="topic-card-top"><span class="topic-number">19</span><span class="topic-type">CSS</span></div>
+          <h2>Box sizing</h2>
+          <p>Include padding and border in an element's declared width.</p>
+          <div class="code-sample"><pre><code>* {
+  box-sizing: border-box;
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Box sizing example">Copy</button></div>
+        </article>
+<!-- Topic card: demonstrates Media query. -->
+<article class="topic-card" data-search="media query apply styles when the viewport matches a condition. @media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+}">
+          <div class="topic-card-top"><span class="topic-number">20</span><span class="topic-type">CSS</span></div>
+          <h2>Media query</h2>
+          <p>Apply styles when the viewport matches a condition.</p>
+          <div class="code-sample"><pre><code>@media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+}</code></pre><button class="copy-button" type="button" aria-label="Copy Media query example">Copy</button></div>
+        </article>
+    </section>
+    <!-- Empty-search message: appears when no topic matches the search text. -->
+    <p class="no-results" hidden>No topics found. Try another search.</p>
+
+    <!-- References: lists external resources for further learning. -->
+    <section class="references" aria-labelledby="references-title">
+      <h2 id="references-title">References &amp; Further Reading</h2>
+      <p>The notes and examples on this page are learning summaries. Consult these official MDN Web Docs pages for complete explanations and up-to-date technical details.</p>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference" target="_blank" rel="noopener noreferrer">MDN CSS reference</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model" target="_blank" rel="noopener noreferrer">MDN CSS box model</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries" target="_blank" rel="noopener noreferrer">MDN CSS media queries</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer: displays the site name and portfolio information. -->
+  <footer><strong>Code Academy</strong><span>Personal Web Development Portfolio · 2026</span></footer>
+
+</body>
+</html>
