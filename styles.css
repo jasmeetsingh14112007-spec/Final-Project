@@ -85,9 +85,10 @@ main { width: min(88%, 1320px); margin: 42px auto 64px; }
 .language-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 
 /* Shared surface styles for cards and content panels. */
-.language-card, .topic-card, .about, .portfolio-note, /* Further-reading links at the bottom of each cheat sheet. */
-.references {
-  background: var(--white); border: 1px solid var(--line); border-radius: 10px;
+.language-card, .topic-card, .about, .portfolio-note {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
 }
 .language-card { padding: 28px; min-height: 240px; }
 .card-icon { width: 52px; height: 52px; display: grid; place-items: center; background: transparent; color: #000000; border-radius: 0; font-weight: 800; font-size: 21px; }
@@ -129,7 +130,8 @@ main { width: min(88%, 1320px); margin: 42px auto 64px; }
     border: none;
 }
 .no-results { text-align: center; padding: 20px; color: var(--muted); }
-.references { margin-top: 34px; padding: 25px 28px; }
+.references { margin-top: 34px;padding: 25px 0; background: transparent; border: none; border-radius: 0;
+}
 .references h2 { margin: 0 0 8px; font-size: 22px; }
 .references p { color: var(--muted); margin: 0 0 12px; }
 .references ul { margin: 0; padding-left: 22px; }
