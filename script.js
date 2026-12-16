@@ -1,32 +1,3 @@
-// Search topic cards and copy code examples on the cheat-sheet pages.
-
-// Find the search field, topic cards, result counter and no-results message.
-const searchInput = document.querySelector(".topic-search");
-const cards = document.querySelectorAll(".topic-card");
-const resultCount = document.querySelector(".result-count");
-const noResults = document.querySelector(".no-results");
-
-// Run the live search only when all required search-page elements exist.
-if (searchInput && resultCount && noResults) {
-  resultCount.textContent = `Showing ${cards.length} topics`;
-
-  // Update the visible topic cards every time the user types in the search field.
-  searchInput.addEventListener("input", () => {
-    const searchText = searchInput.value.trim().toLowerCase();
-    let visibleCards = 0;
-
-    // Check each card title, description and search keywords for a match.
-    cards.forEach((card) => {
-      const cardText = `${card.textContent} ${card.dataset.search || ""}`.toLowerCase();
-      const matches = cardText.includes(searchText);
-      card.hidden = !matches;
-      if (matches) visibleCards++;
-    });
-
-    resultCount.textContent = `Showing ${visibleCards} of ${cards.length} topics`;
-    noResults.hidden = visibleCards !== 0;
-  });
-}
 
 // Add copy behaviour to every Copy button beside a code example.
 document.querySelectorAll(".copy-button").forEach((button) => {

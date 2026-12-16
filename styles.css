@@ -102,11 +102,6 @@ main { width: min(88%, 1320px); margin: 42px auto 64px; }
 .portfolio-note p { margin-top: 8px; }
 .center { text-align: center; margin-top: 35px; }
 
-/* Search field and result-count layout. */
-.search-area { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin: 25px 0; }
-.topic-search { width: min(60%, 520px); padding: 12px 14px; border: 1px solid #cbd5d5; border-radius: 7px; background: white; }
-.result-count { color: var(--muted); font-size: 14px; }
-
 /* Grid layout for the HTML, CSS and JavaScript topic cards. */
 .topic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
 .topic-card { padding: 20px; min-width: 0; }
@@ -129,7 +124,6 @@ main { width: min(88%, 1320px); margin: 42px auto 64px; }
     color: var(--teal-dark);
     border: none;
 }
-.no-results { text-align: center; padding: 20px; color: var(--muted); }
 .references { margin-top: 34px;padding: 25px 0; background: transparent; border: none; border-radius: 0;
 }
 .references h2 { margin: 0 0 8px; font-size: 22px; }
@@ -160,8 +154,6 @@ footer strong { color: var(--teal); }
   .language-grid, .topic-grid { grid-template-columns: 1fr; }
   .language-card { min-height: auto; }
   .about { grid-template-columns: 1fr; gap: 10px; }
-  .search-area { align-items: stretch; flex-direction: column; }
-  .topic-search { width: 100%; }
   footer { flex-direction: column; text-align: center; }
   html {
   scroll-behavior: smooth;
